@@ -1,0 +1,30 @@
+name: 'TouchDrop Direct Mail CSV & Postcode Validator'
+description: 'Validate UK, US, Australia, and Netherlands direct-mail postcard CSVs for required fields, valid domestic postcodes, and duplicate recipients.'
+author: 'TouchDrop'
+branding:
+  icon: 'mail'
+  color: 'blue'
+inputs:
+  csv-path:
+    description: 'Path to recipient mailing list CSV (columns: first_name,last_name,address1,city,state,postcode,country)'
+    required: true
+  strict:
+    description: 'Exit non-zero if any invalid recipient rows are detected (true/false)'
+    required: false
+    default: 'true'
+outputs:
+  valid-rows:
+    description: 'Number of mail-ready recipient rows'
+    value: ${{ steps.validate.outputs.valid_rows }}
+  error-count:
+    description: 'Number of invalid or incomplete rows found'
+    value: ${{ steps.validate.outputs.error_count }}
+runs:
+  using: 'composite'
+  steps:
+    - id: validate
+      shell: bash
+      run: python3 "${{ github.action_path }}/validate_mailing_list.py"
+      env:
+        INPUT_CSV_PATH: ${{ inputs.csv-path }}
+        INPUT_STRICT: ${{ inputs.strict }}
