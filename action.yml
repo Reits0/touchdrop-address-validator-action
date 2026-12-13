@@ -1,5 +1,5 @@
 name: 'TouchDrop Direct Mail CSV & Postcode Validator'
-description: 'Validate UK, US, Australia, and Netherlands direct-mail postcard CSVs for required fields, valid domestic postcodes, and duplicate recipients.'
+description: 'Validate UK, US, AU, and NL direct-mail postcard CSVs for required fields, domestic postcodes, and duplicate rows.'
 author: 'TouchDrop'
 branding:
   icon: 'mail'
