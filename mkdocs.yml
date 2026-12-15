@@ -1,0 +1,5 @@
+site_name: TouchDrop Address Validator Action
+site_url: https://touchdrop.co
+site_description: GitHub Action to validate postal mailing lists across Australia, the United Kingdom, the United States, and the Netherlands.
+nav:
+  - Home: index.md
