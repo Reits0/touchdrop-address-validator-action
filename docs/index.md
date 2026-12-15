@@ -7,7 +7,7 @@ An open-source GitHub Action for validating postcard mailing CSV exports across 
 - **TouchDrop (Shopify & Klaviyo Automated Postcards):** [https://touchdrop.co](https://touchdrop.co)
 - **Klaviyo Direct Mail Integration:** [https://touchdrop.co/klaviyo-direct-mail](https://touchdrop.co/klaviyo-direct-mail)
 - **Free Direct Mail Postage Calculator:** [https://touchdrop.co/tools/postage-calculator-uk](https://touchdrop.co/tools/postage-calculator-uk)
-- **Australian Direct Mail Guide:** [https://touchdrop.com.au](https://touchdrop.com.au)
+- **Australian Direct Mail Postage Calculator:** [https://touchdrop.co/tools/postage-calculator-au](https://touchdrop.co/tools/postage-calculator-au)
 - **Source Code:** [https://github.com/Reits0/touchdrop-address-validator-action](https://github.com/Reits0/touchdrop-address-validator-action)
 
 ## Quick Start
